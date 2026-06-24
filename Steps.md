@@ -55,5 +55,23 @@ This app is a preview app for Federgraph meshes. The Federgraph mesh can vary in
 
 ## FC91U
 
+In this step I have removed the menu item for loading the data of an existing, exported mesh.
+
+![screenshot of FC91Z](images/FC91U.png)
+
+Instead, I added a minimal version of the FederEquation, as well as a MeshBuilder class and MeshParams class.
+
+The mesh is now created in code, no need to load exported data from a file.
+
+Note that the mesh is not closed. It only consists of the 3D surface that corresponds to the Federgraph formula, z = f(x, y).
+
+In later steps I will add the code that is necessary to add a bottom and close the open sides.
+
+Also note that the hands are not flipped. Hands are not flipped by default. Flipping the hands, as shown in previous steps, is an odd extra, which will be added later.
+
+## FC91S
+
+
+
 
 
