@@ -23,11 +23,27 @@ In this step we will use a TViewport3D to display a cube.
 
 In a following step we will display the Federgraph mesh instead of a cube, but it helps to start with a cube, a place-holder.
 
-Also added is code for TFederMaterial, a class that has a MaterialSource property. We need this color the mesh, in an appropriate way to show stripes of color. The Federgraph mesh, which we have in mind, uses horizontal stripes to show lines of same height.
+Also added is code for TFederMaterial, a class that has a MaterialSource property. We need this to color the mesh in an appropriate way to show stripes of color. The Federgraph mesh, which we have in mind, uses horizontal stripes to show lines of same height.
 
 ## FC91X
 
+In this step we will replace the cube with the Federgraph mesh.
 
- 
+![screenshot of FC91Z](images/FC91X.png)
+
+The mesh data will be loaded from the .obj file, which is now included in the repo.
+
+Note that the TViewport3D component can accept keyboard shortcuts.
+When you press space bar, the edges of the triangles will be shown, toggled on or off.
+
+Also note that you can zoom in and out with control mouse wheel.
+You can pan the mesh object around with control mouse move.
+You can rotate the mesh with mouse move, around x and y axis.
+Right mouse move will rotate around the global z axis.
+
+When the Federgraph project will perhaps be rebuild on another platform, I mean another programming language, we will probably start with an existing viewer app, with a decent orbit control component, and then use custom code to create the federgraph app.
+
+## FC91W
+
 
 
