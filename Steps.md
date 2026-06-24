@@ -45,5 +45,15 @@ When the Federgraph project will perhaps be rebuild on another platform, I mean 
 
 ## FC91W
 
+In this step I added a menu item and code that will allow for opening an .obj file, in particular the mesh file that was exported by a later version of the Federgraph FC91 app.
+
+![screenshot of FC91Z](images/FC91W.png)
+
+When the app launches, a cube will be shown, the cube from step FC91Y. Only after successfully loading a mesh file, via the menu item, will the cube be replaced by the Federgraph mesh.
+
+This app is a preview app for Federgraph meshes. The Federgraph mesh can vary in shape and detail, so there will be a use case for previewing them in an app. FC91W should be saved for future use.
+
+## FC91U
+
 
 
