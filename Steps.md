@@ -77,7 +77,25 @@ In this step I added code to the MeshBuilder, so that flipped hands are possible
 
 It is good to be able to see the diff, because it may be that you are not interested in flipped hands. The flipped hands feature is only needed for the special set of params that has been identified as the Federgraph figure. But it can be turned off, if not needed.
 
+# RC91R
 
+In this step I added code for SolidPart.
 
+![screenshot of FC91R](images/FC91R.png)
 
+SolidPart inherits form TDummy and is a group that contains meshes for the surfaced, the bottom and the sides.
 
+![screenshot of FC91R2](images/FC91R2.png)
+
+Also in this step I have done some refactoring, I have moved code away from the main form and into classes. Now the app begins to compare better to the later stages of the fully developed app.
+Unit RiggVar.App.Main.pas and RiggVar.App.Main0.pas are important pascal units of the app. It has been decided to structure the app in this way.
+Folder FB contains units that contain base classes, at least that was the intention.
+
+The full app is much more complicated, and this step was derived by removing features, one by one. The fully developed app is FC91A.
+
+A lot has been removed in order to arrive at FC91R.
+The structure of the app or the naming of the files may not make sense immediately, but I hope it will, when I have added more steps.
+
+I use Araxis Merge to compare directories and I can easily what changed. This is how I worked so far, without AI. To be able to compare steps is important.
+
+FC91R is the last step in the series of steps, before it becomes complicated. I will now add a branch, branch FC91A, and  continue to add to the project there.
