@@ -1,8 +1,10 @@
 ## FC91Z
 
-FC91Z is the first real comit in the repo.
+FC91Z is the first real commit in the repo.
 
 It has a main form with a TMemo control which is configured at run time, in FormCreate.
+
+![screenshot of FC91Z](images/FC91Z.png)
 
 Further, there is code for a TMeshReaderOBJ class, the purpose of which is to load and parse an .obj file with mesh data for the Federgraph figure.
 
@@ -16,6 +18,8 @@ In a following step we will use the MeshReader to load exported data and display
 ## FC91Y
 
 In this step we will use a TViewport3D to display a cube.
+
+![screenshot of FC91Z](images/FC91Y.png)
 
 In a following step we will display the Federgraph mesh instead of a cube, but it helps to start with a cube, a place-holder.
 
